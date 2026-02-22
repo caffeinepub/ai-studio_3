@@ -1,0 +1,24 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-header-h1-text-from-rename-ai-sds-studio-to-ai-sds-studio-in-the-layout-component-at-xpath-html-1-body-1-div-1-div-1-header-1-div-1-div-1-div-1-h1-1",
+      "featureTitle": "Update the header h1 text from 'Rename Ai SDS Studio' to 'AI SDS STUDIO' in the Layout component at XPath /html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/h1[1]",
+      "files": [
+        "frontend/src/components/Layout.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

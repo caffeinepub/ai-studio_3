@@ -1,0 +1,38 @@
+{
+  "kind": "build_request",
+  "title": "Update app name to 'AI SDS STUDIO' in header",
+  "projectName": "AI SDS STUDIO",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-12",
+      "text": "Update the header h1 text from 'Rename Ai SDS Studio' to 'AI SDS STUDIO' in the Layout component at XPath /html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/h1[1]",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "Ai SDS STUDIO"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The header displays 'AI SDS STUDIO' as the app name",
+        "The text styling and formatting remain consistent with the current design"
+      ]
+    }
+  ],
+  "constraints": [
+    "Only modify the header h1 element text content",
+    "Do not change any other parts of the Layout component"
+  ],
+  "nonGoals": [
+    "Changing the project name in package.json or other configuration files",
+    "Modifying any other UI elements",
+    "Updating branding in other locations"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
